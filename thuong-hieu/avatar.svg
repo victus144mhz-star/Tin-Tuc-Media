@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#FF5A1F"/><stop offset="1" stop-color="#D3101C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <!-- Ngọn lửa thay cho dấu sắc của chữ Ó -->
+  <g id="flame" transform="translate(424 455) scale(1.08)">
+    <path d="M0 0 C-72 -8 -104 -66 -82 -128 C-70 -162 -42 -182 -34 -222 C-10 -204 0 -184 0 -160 C30 -192 62 -232 92 -288 C98 -224 118 -178 104 -112 C92 -48 58 -4 0 0 Z" fill="#FFD21F"/>
+    <path d="M6 -14 C-30 -18 -44 -48 -30 -78 C-20 -100 2 -112 14 -142 C40 -112 58 -84 48 -52 C42 -30 28 -14 6 -14 Z" fill="#FFF6D6"/>
+  </g>
+  <text id="t" x="540" y="790" text-anchor="middle" font-family="Inter Display, Inter" font-weight="900" font-size="430" textLength="870" lengthAdjust="spacingAndGlyphs" fill="#fff">NONG</text>
+</svg>
