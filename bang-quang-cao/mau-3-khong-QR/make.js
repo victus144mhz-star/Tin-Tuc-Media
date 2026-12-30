@@ -44,10 +44,8 @@ function svg(dir,name){const t=TH[name],icons=iconsOf(t.ic,t.tile),L=dir=='trai'
  <radialGradient id="glow"><stop offset="0" stop-color="${t.glow}"/><stop offset="1" stop-color="${t.top}"/></radialGradient>
  <radialGradient id="lamp"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
  <rect x="-10" y="-10" width="1220" height="1620" fill="${t.top}"/>
- <g transform="translate(600 426) scale(1.02 .98)">${car}</g>
- ${T('CAM LÂM AUTO',A,{x:600,base:240,cap:165,maxW:1095,fill:t.name})}
- ${T('TRUNG TÂM BẢO DƯỠNG, SỬA CHỮA',B,{x:600,base:317,cap:42,maxW:1095,fill:t.sub})}
- ${T('VÀ NÂNG CẤP Ô TÔ',B,{x:600,base:397,cap:42,maxW:1095,fill:t.sub})}
+ <g transform="translate(600 333) scale(1.19)">${car}</g>
+ ${T('CAM LÂM AUTO',A,{x:600,base:256,cap:168,maxW:1095,fill:t.name})}
  <rect x="-10" y="772" width="1220" height="540" fill="${t.pan}"/>
  ${row(0,'BẢO DƯỠNG XE')}${row(1,'CHĂM SÓC XE')}${row(2,'ĐỒ CHƠI XE')}
  <rect x="-10" y="1312" width="1220" height="298" fill="${t.ft}"/>
